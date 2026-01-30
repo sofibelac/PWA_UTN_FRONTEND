@@ -21,7 +21,7 @@ url de consulta -> direccion de nuestro servidor
 un objeto de configuracion
 */
 
-const URL_API = 'http://localhost:8080'
+const URL_API = import.meta.env.VITE_API_URL
 
 // Funcion login
 export async function login (email, password) {
