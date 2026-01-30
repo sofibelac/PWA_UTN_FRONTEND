@@ -3,8 +3,8 @@ import { Route } from 'react-router'
 import { Routes } from 'react-router'
 import LoginScreen from './Screens/LoginScreen/LoginScreen'
 import RegisterScreen from './Screens/RegisterScreen/RegisterScreen'
-import AuthContextProvider from './Context/AuthContext'
 import AuthMiddleware from './Middlewares/AuthMiddleware'
+import AuthContextProvider from './Context/AuthContext'
 
 function App() {
 
