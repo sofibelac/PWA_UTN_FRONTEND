@@ -3,7 +3,7 @@ import useRequest from "./useRequest"
 import { login } from "../servicies/authService"
 import useForm from "./useForm"
 import { useContext, useEffect } from "react"
-import { AUTH_TOKEN_KEY, AuthContext } from "../context/AuthContext"
+import { AUTH_TOKEN_KEY, AuthContext } from "../Context/AuthContext"
 
 /* responsabilidad -> logica del login */
 
